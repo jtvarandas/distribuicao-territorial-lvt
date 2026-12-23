@@ -1,5 +1,9 @@
 # Distribuição Territorial LVT — Distribuição por Elemento
 
+**Live Demo / Demonstração:** [jtvarandas.github.io/distribuicao-territorial-lvt](https://jtvarandas.github.io/distribuicao-territorial-lvt/)
+
+![Distribuição Territorial LVT — Mapa interativo SVG](preview.png)
+
 > **EN** — Interactive geospatial web application for planning and balancing the allocation of **264 Portuguese public school clusters and non-clustered schools** across the 5 NUTS III sub-regions of *Lisboa e Vale do Tejo* (Grande Lisboa, Península de Setúbal, Oeste, Lezíria do Tejo, and Médio Tejo) among 4 regional team members (target: 66 units each). Built as a single zero-dependency HTML/JS/SVG file featuring a custom vector map, reversible event-sourced change history, native `.xlsx` export written from scratch in pure JavaScript, and automatic offline demo mode (`goLocal`).
 >
 > **PT** — Aplicação web geoespacial interativa para planear e equilibrar a distribuição de **264 agrupamentos de escolas e escolas não agrupadas** nas 5 sub-regiões NUTS III de Lisboa e Vale do Tejo por 4 elementos (alvo de 66 unidades por elemento). Construída num único ficheiro HTML/JS/SVG sem dependências externas, com mapa vetorial interativo, histórico reversível de alterações, exportação nativa para Excel (`.xlsx`) gerada de raiz em JavaScript puro e modo local autónomo (`goLocal`).
